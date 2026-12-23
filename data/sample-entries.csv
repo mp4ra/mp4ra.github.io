@@ -190,3 +190,7 @@ scl6,SCL6 audio,Audio,SCL6,
 savp,SAV Parametric Ultrasonic Verification,Metadata,SAVX,
 vqem,Quality metrics,Metadata,Metrics,
 ahap,Apple Haptic and Audio Pattern (AHAP),Haptics,Apple,
+dav2,"New sample entry type for Dolby Vision for use with AV2.
+Exact use will be specified with next revision of above mentioned document (already listed in ""References"" as ""Dolby Vision"")
+
+Depends on https://github.com/mp4ra/mp4ra.github.io/issues/362",,,
