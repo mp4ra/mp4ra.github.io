@@ -190,3 +190,15 @@ scl6,SCL6 audio,Audio,SCL6,
 savp,SAV Parametric Ultrasonic Verification,Metadata,SAVX,
 vqem,Quality metrics,Metadata,Metrics,
 ahap,Apple Haptic and Audio Pattern (AHAP),Haptics,Apple,
+dvvc,"New sample entry type for Dolby Vision for use with VVC.
+
+- `dvvc` shall be derived from `vvc1`
+- `dvvi` shall be derived from `vvi1`
+
+Exact use will be specified with next revision of above mentioned document (already listed in ""References"" as ""Dolby Vision"")",,,
+dvvi,"New sample entry type for Dolby Vision for use with VVC.
+
+- `dvvc` shall be derived from `vvc1`
+- `dvvi` shall be derived from `vvi1`
+
+Exact use will be specified with next revision of above mentioned document (already listed in ""References"" as ""Dolby Vision"")",,,
